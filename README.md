@@ -68,7 +68,6 @@ Mein Arbeitsschwerpunkt innerhalb des Teams lag auf der Entwicklung und Untersuc
 - Analyse und Aufbereitung der Radaraufnahmen mit Python und NumPy.
 - Entwicklung eines zusätzlichen rohdatennahen Feature-Engineering-Ansatzes mit 24 zeitlichen, statistischen, spektralen und antennenbezogenen Merkmalen.
 - Training und experimentelle Evaluation eines Random-Forest-Klassifikators mit scikit-learn.
-- Untersuchung verschiedener Hyperparameter mittels Grid Search und Cross-Validation.
 - Berücksichtigung der ungleichen Klassenverteilung und Untersuchung der Klassifikationsschwelle.
 - Vorbereitung der Einbindung des eigenen Ansatzes über die gemeinsame ML-Modellschnittstelle.
 
